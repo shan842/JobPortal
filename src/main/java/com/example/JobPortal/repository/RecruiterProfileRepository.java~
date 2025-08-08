@@ -1,0 +1,4 @@
+package com.example.JobPortal.repository;
+
+public interface RecruiterProfileRepository {
+}
